@@ -1,0 +1,26 @@
+# Environment & Secret Keys (NEVER push to GitHub)
+.env
+*.env
+.env.local
+
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Python Virtual Environments & Cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Production Builds & Logs
+client/dist/
+dist/
+*.log
+npm-debug.log*
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
